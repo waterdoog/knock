@@ -1,0 +1,21 @@
+{
+  "name": "knock",
+  "version": "0.1.0",
+  "description": "An internal agent network. Ask a colleague's agent without handing over access to everything.",
+  "scripts": {
+    "build": "tsc",
+    "demo": "tsc && node dist/demo.js"
+  },
+  "license": "Apache-2.0",
+  "type": "module",
+  "dependencies": {
+    "@aicoo/sharedos": "^0.1.0-alpha.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=22.5"
+  }
+}
